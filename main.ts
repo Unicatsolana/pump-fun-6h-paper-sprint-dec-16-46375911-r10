@@ -1,5 +1,11 @@
 // Pump.fun 6H Paper Sprint (Dec 16), entry e10.
 //
+// Metode e10 (persis AUDIT.md): ukuran seed breadth
+// 2% equity (dari 0,5%), seed yang terbukti langsung
+// compounding dari fill pertama; exit dead-flow
+// mengetat ke -3,0 SOL sesudah equity >= 30 (di
+// bawah 30 tetap -3,5 SOL), di bawah 85% peak.
+//
 // Wiring only. Every trading decision lives in
 // strategy.ts; this file hands that strategy to the
 // kit SDK shim in vendor/makefun-bot.ts and does
